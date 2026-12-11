@@ -78,16 +78,6 @@ A PostgreSQL-backed REST API for managing coding practice, tracking problem-solv
 
 **Tech Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, Pydantic, Docker
 
-### Legal RAG Evaluation Framework
-
-A research project focused on evaluating local LLM-powered retrieval-augmented generation systems for legal documents.
-
-- Hybrid retrieval and cross-encoder reranking
-- Skill-based evaluation of generated responses
-- Multi-hop reasoning and faithfulness evaluation
-- Local LLM experimentation
-
-**Focus Areas:** RAG, NLP, Information Retrieval, LLM Evaluation
 
 ### Student Placement Predictor
 
